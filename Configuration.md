@@ -35,6 +35,6 @@ Add the following to your configuration file inside the `platforms` array.
 | --- | :---: | :---: | --- |
 | `devices` | `array` | - |  |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the Meater service. |
-| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard, and also shows debug messages when Homebridge's own debug mode is on. |
 | `enableMatter` | `boolean` | `true` | Uses Matter automatically when Homebridge v2.0 Matter support is available. Disable this to force HAP-only behavior. |
 | `allowInvalidCharacters` | `boolean` | `false` | Keep accessory names exactly as the provider reports them. Without this, characters HomeKit does not accept are stripped out and the change is reported in the log. |
